@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hitta hit | Royal Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Hoppa till innehåll</a>
+    <header>
+        <div class="header-top">
+            <div class="logo-container"><img src="logga.webp" alt="Royal Hotel" class="logo"></div>
+            <div class="hero-banner">
+                <img src="pool-lg.webp" alt="Hotellets läge" loading="eager">
+            </div>
+        </div>
+        <nav>
+            <button class="menu-toggle" aria-label="Meny" aria-expanded="false" aria-controls="main-nav">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <ul id="main-nav">
+                <li><a href="index.html">Välkommen</a></li>
+                <li><a href="boka.html">Boka</a></li>
+                <li><a href="hitta.html" class="active">Hitta</a></li>
+                <li><a href="kontakta.html">Kontakta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container">
+    <div class="card-grid">
+        <article class="card">
+            <h2>Hitta till oss</h2>
+            <p>Vi ligger centralt belägna i Storstad med gångavstånd till centralstationen.</p>
+            <div class="map-container">
+                <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2034.8197177610444!2d18.0567!3d59.3326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTnCsDE5JzU3LjQiTiAxOMKwMDMnMjQuMSJF!5e0!3m2!1ssv!2sse!4v1625000000000!5m2!1ssv!2sse" 
+    height="300" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    title="Karta till Royal Hotel">
+</iframe>
+            </div>
+        </article>
+
+        <article class="card">
+            <h2>Transport</h2>
+            <p><strong>Bil:</strong> Parkeringsgarage finns under hotellet.</p>
+            <p><strong>Tåg:</strong> Centralstationen ligger 5 minuters promenad bort.</p>
+            <p><strong>Flyg:</strong> Flygbussar stannar precis utanför.</p>
+        </article>
+    </div>
+</main>
+
+    <footer>
+        <p>© 2026 Royal Hotel | Storgatan 1, 123 45 Storstad</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

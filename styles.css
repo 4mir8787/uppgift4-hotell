@@ -1,0 +1,88 @@
+:root {
+    --primary: #2c3e50;
+    --accent: #e67e22;
+    --text: #333;
+    --bg: #f4f7f6;
+    --white: #ffffff;
+    --shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--bg);
+}
+
+/* Tillgänglighet: Skärmläsarlänk */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: var(--accent);
+    color: white;
+    padding: 8px;
+    z-index: 2000;
+}
+.skip-link:focus { top: 0; }
+
+/* Header */
+header { background: var(--white); border-bottom: 2px solid #ddd; }
+.header-top { display: flex; flex-wrap: wrap; }
+.logo-container { flex: 1; min-width: 200px; display: flex; justify-content: center; padding: 20px; }
+.logo { max-width: 150px; height: auto; }
+.hero-banner { flex: 3; min-width: 300px; max-height: 400px; overflow: hidden; }
+.hero-banner img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Navigation */
+nav { background: var(--primary); position: sticky; top: 0; z-index: 1000; }
+nav ul { display: flex; list-style: none; max-width: 1200px; margin: 0 auto; }
+nav a { color: white; text-decoration: none; padding: 15px 25px; display: block; font-weight: bold; }
+nav a:hover, nav a.active { background: rgba(255,255,255,0.1); border-bottom: 3px solid var(--accent); }
+
+/* Hamburgarmeny */
+.menu-toggle { display: none; background: none; border: none; cursor: pointer; padding: 15px; }
+.bar { display: block; width: 25px; height: 3px; background: white; margin: 5px 0; transition: 0.3s; }
+
+/* Layout */
+.container { max-width: 1200px; margin: 40px auto; padding: 0 20px; min-height: 60vh; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.card { background: var(--white); padding: 30px; border-radius: 8px; box-shadow: var(--shadow); }
+.card h2 { color: var(--primary); margin-bottom: 15px; }
+
+/* Form */
+.form-group { margin-bottom: 15px; }
+label { display: block; font-weight: bold; margin-bottom: 5px; }
+input, select, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 1rem; }
+.send-btn { background: var(--primary); color: white; padding: 12px 25px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; width: 100%; }
+.send-btn:hover { background: #34495e; }
+
+/* Footer */
+footer { background: #333; color: white; text-align: center; padding: 30px; margin-top: 50px; }
+footer a { color: var(--accent); }
+
+/* Responsivitet */
+@media (max-width: 768px) {
+    .menu-toggle { display: block; }
+    nav ul { display: none; flex-direction: column; width: 100%; }
+    nav ul.show { display: flex; }
+    .hero-banner { max-height: 200px; }
+}
+
+/* Gör alla iframes (kartan) responsiva */
+iframe {
+    width: 100%;    /* Här tillåter CSS procent, till skillnad från HTML-attributet */
+    border-radius: 8px;
+    display: block;
+}
+
+.map-container {
+    margin-top: 20px;
+    width: 100%;
+}

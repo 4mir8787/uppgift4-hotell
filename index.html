@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Upplev lyx på Royal Hotel i hjärtat av Storstad. Boka din vistelse idag.">
+    <title>Royal Hotel | Lyxigt boende i Storstad</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Hoppa till innehåll</a>
+
+    <header>
+        <div class="header-top">
+            <div class="logo-container">
+                <img src="logga.webp" alt="Royal Hotel logotyp" class="logo">
+            </div>
+            <div class="hero-banner">
+                <picture>
+                    <source media="(max-width: 600px)" srcset="pool-sm.webp">
+                    <source media="(max-width: 1100px)" srcset="pool-md.webp">
+                    <img src="pool-lg.webp" alt="Vår vackra hotellpool vid havet under solnedgången" loading="eager">
+                </picture>
+            </div>
+        </div>
+
+        <nav>
+            <button class="menu-toggle" aria-label="Öppna meny" aria-expanded="false" aria-controls="main-nav">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul id="main-nav">
+                <li><a href="index.html" class="active">Välkommen</a></li>
+                <li><a href="boka.html">Boka</a></li>
+                <li><a href="hitta.html">Hitta</a></li>
+                <li><a href="kontakta.html">Kontakta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container">
+        <section class="card-grid">
+            <article class="card">
+                <h2>Välkommen till Royal Hotel</h2>
+                <p>Njut av en vistelse där komfort möter elegans. Vårt hotell erbjuder förstklassig service, prisbelönta restauranger och ett läge som gör att du har nära till allt.</p>
+                <p>Oavsett om du reser i tjänsten eller för nöje, ser vi till att din tid hos oss blir speciell.</p>
+            </article>
+
+            <article class="card">
+                <h2>Varför välja oss?</h2>
+                <ul class="feature-list">
+                    <li>Centralt läge med utsikt över vattnet.</li>
+                    <li>Exklusivt spa och träningsanläggning.</li>
+                    <li>Gratis höghastighets-Wi-Fi i alla rum.</li>
+                    <li>24-timmars rumsservice.</li>
+                </ul>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Royal Hotel | Storgatan 1, 123 45 Storstad | <a href="tel:012123456">012 - 12 34 56</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

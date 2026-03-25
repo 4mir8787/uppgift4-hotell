@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boka rum | Royal Hotel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Hoppa till innehåll</a>
+
+    <header>
+        <div class="header-top">
+            <div class="logo-container"><img src="logga.webp" alt="Royal Hotel" class="logo"></div>
+            <div class="hero-banner">
+                <img src="pool-lg.webp" alt="Våra lyxiga rum" loading="eager">
+            </div>
+        </div>
+        <nav>
+            <button class="menu-toggle" aria-label="Meny" aria-expanded="false" aria-controls="main-nav">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <ul id="main-nav">
+                <li><a href="index.html">Välkommen</a></li>
+                <li><a href="boka.html" class="active">Boka</a></li>
+                <li><a href="hitta.html">Hitta</a></li>
+                <li><a href="kontakta.html">Kontakta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container">
+        <section class="card">
+            <h2>Boka din vistelse</h2>
+            <form id="booking-form" action="#" method="POST">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="fname">Förnamn</label>
+                        <input type="text" id="fname" name="fname" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lname">Efternamn</label>
+                        <input type="text" id="lname" name="lname" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="rooms">Antal rum</label>
+                        <select id="rooms" name="rooms">
+                            <option value="1">1 rum</option>
+                            <option value="2">2 rum</option>
+                            <option value="3">3+ rum</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="extra">Övriga önskemål</label>
+                        <textarea id="extra" name="extra" rows="4"></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="send-btn">Skicka bokningsförfrågan</button>
+            </form>
+        </section>
+     </main>
+
+    <footer>
+        <p>© 2026 Royal Hotel | Storgatan 1, 123 45 Storstad</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
